@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom font theme */
+:root {
+  --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Global font */
+body {
+  font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(135deg, #FFA64D, #B25B09);
+  min-height: 100vh;
+}
+
+/* Custom focus and form styling */
+input:focus, textarea:focus, select:focus {
+  box-shadow: 0 0 0 4px rgba(255, 127, 17, 0.3);
+  border-color: #FF7F11;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:focus {
+  box-shadow: 0 0 0 3px rgba(255, 127, 17, 0.5);
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Responsive container max-width override */
+@layer utilities {
+  .container {
+    max-width: 1200px;
+  }
+
+  /* New input focus utility class */
+  .input-focus {
+    box-shadow: 0 0 0 4px #FFA64D; /* orange 400 */
+    border-color: #FF7F11; /* orange 500 */
+    outline: none;
+  }
+}

@@ -1,0 +1,14 @@
+<label class="inline-flex items-center" for="remember">
+                <input type="checkbox" name="remember" id="remember" class="mr-3 h-5 w-5 rounded border-gray-300 focus:ring-orange" />
+                <span class="text-gray-700 font-medium">Remember me</span>
+            </label>
+            <a href="{{ route('password.request') }}" class="text-orange hover:underline font-semibold" tabindex="0">Forgot your password?</a>
+        </div>
+=======
+        <div class="flex items-center justify-between mb-10 text-sm">
+            <label class="inline-flex items-center cursor-pointer" for="remember">
+                <input type="checkbox" name="remember" id="remember" class="mr-3 h-5 w-5 rounded border-gray-300 focus:ring-orange" />
+                <span class="text-gray-700 font-medium hover:text-orange focus:outline-none focus:ring-2 focus:ring-orange cursor-pointer">Remember me</span>
+            </label>
+            <a href="{{ route('password.request') }}" class="text-orange hover:underline font-semibold focus:outline-none focus:ring-2 focus:ring-orange" tabindex="0">Forgot your password?</a>
+        </div>

@@ -1,0 +1,18 @@
+<div class="mb-8 p-6 bg-red-100 text-red-900 rounded shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+        <ul class="list-disc pl-7 space-y-2 font-semibold text-red-900">
+            @foreach ($errors->all() as $error)
+            <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+    @endif
+=======
+    @if ($errors->any())
+    <div class="mb-10 p-6 bg-red-100 text-red-900 rounded shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+        <ul class="list-disc pl-8 space-y-3 font-semibold text-red-900">
+            @foreach ($errors->all() as $error)
+            <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
+    @endif

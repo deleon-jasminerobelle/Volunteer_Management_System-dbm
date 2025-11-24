@@ -1,0 +1,8 @@
+class="w-full bg-orange text-white font-extrabold py-4 rounded-lg shadow-lg transition duration-300 ease-in-out hover:bg-orange-dark focus:outline-none focus:ring-6 focus:ring-orange-light transform hover:scale-105">
+            Login
+        </button>
+=======
+        <button type="submit"
+            class="w-full bg-orange text-white font-extrabold py-4 rounded-lg shadow-lg transition duration-300 ease-in-out hover:bg-orange-dark focus:outline-none focus:ring-6 focus:ring-orange-light transform hover:scale-105">
+            Login
+        </button>
