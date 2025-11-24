@@ -97,7 +97,8 @@
                     </div>
                 </div>
 
-                <form id="volunteerForm" novalidate>
+<form id="volunteerForm" method="POST" action="{{ route('volunteer.submit') }}" novalidate>
+    @csrf
                     <!-- Section 1: Personal Information -->
                     <div class="mb-10">
                         <div class="flex items-center gap-3 mb-6">

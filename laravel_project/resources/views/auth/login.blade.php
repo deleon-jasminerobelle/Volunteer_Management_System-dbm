@@ -39,9 +39,6 @@
                     </div>
                 </div>
 
-                <div class="mb-6 flex justify-center">
-                    <img src="{{ asset('assets/nlcom_logo.jpg') }}" alt="NLCom Logo" class="h-12 w-auto rounded-lg shadow-md" />
-                </div>
 
                 <!-- Error Messages -->
                 <div class="mb-6 p-4 bg-red-50 border border-red-200 text-red-700 rounded-lg fade-in hidden" id="errorAlert">
@@ -56,7 +53,8 @@
                     </div>
                 </div>
 
-                <form id="loginForm" novalidate>
+<form id="loginForm" method="POST" action="{{ route('login') }}" novalidate>
+    @csrf
                     <!-- Email Field -->
                     <div class="mb-6 input-group">
                         <label for="email" class="block text-sm font-semibold text-gray-700 mb-2 transition-colors duration-200">
@@ -154,7 +152,7 @@
             <div class="px-8 py-6 bg-gray-50 border-t border-gray-100">
                 <p class="text-center text-sm text-gray-600">
                     Don't have an account? 
-                    <a href="#" class="font-semibold text-orange-600 hover:text-orange-700 transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 rounded px-1">
+                    <a href="{{ route('register') }}" class="font-semibold text-orange-600 hover:text-orange-700 transition-colors focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 rounded px-1">
                         Sign up
                     </a>
                 </p>

@@ -1,33 +1,20 @@
-# TODO for UI/UX and Tailwind CSS Fixes on Login and Volunteer Form Pages
+# TODO - Fix Route Access Issue for Login, Signup, Dashboard
 
-## 1. Login Page (resources/views/auth/login.blade.php)
-- [ ] Improve vertical spacing and layout consistency between input fields and labels
-- [ ] Enhance error message styles with more contrast and spacing
-- [ ] Refine submit button styles to be more prominent with hover and focus effects
-- [ ] Ensure checkbox and link styling matches site theme and provides clear feedback on hover/focus
-- [ ] Check and apply consistent ARIA and accessibility attributes
+## Information Gathered:
+- Login and registration routes are under "guest" middleware in routes/web.php.
+- Dashboard and volunteer routes under "auth" middleware.
+- AuthController.php login and register methods redirect to /dashboard route which does not exist.
+- Correct dashboard route is /volunteer/dashboard, handled by VolunteerController@dashboard.
+- No /dashboard route found in routes/web.php.
 
-## 2. Volunteer Form Page (resources/views/volunteer/form.blade.php)
-- [ ] Improve grid responsiveness on smaller screen sizes
-- [ ] Enhance vertical spacing between inputs and labels
-- [ ] Refine textarea sizing and alignment with inputs
-- [ ] Enhance error message styles with better visibility and spacing
-- [ ] Refine submit button styles with hover and focus ring effects
-- [ ] Ensure select and checkbox elements have consistent styling and feedback
-- [ ] Check ARIA attributes for accessibility
+## Plan:
+- Edit laravel_project/app/Http/Controllers/AuthController.php:
+  - Update redirect in login() method from '/dashboard' to '/volunteer/dashboard'.
+  - Update redirect in register() method from '/dashboard' to '/volunteer/dashboard'.
 
-## 3. CSS Enhancements (resources/css/app.css)
-- [ ] Extract repeated input focus styles using Tailwind @apply directive
-- [ ] Add any additional utility classes needed for shared styles (e.g., error states)
-- [ ] Review container max-width and padding consistency with layout
+## Dependent Files to Edit:
+- laravel_project/app/Http/Controllers/AuthController.php
 
-## Follow-up Steps
-- [ ] Implement the above changes incrementally with clear commit messages
-- [ ] Test pages on multiple screen sizes for responsiveness and usability
-- [ ] Verify accessibility attributes and keyboard navigation
-- [ ] Review color contrast for readability and compliance
-- [ ] Final review for visual polish and consistency across both pages
-
----
-
-This plan ensures improved usability, accessibility, and visual polish using tailored Tailwind CSS utilities and best practices.
+## Follow-up Steps:
+- Test login and registration redirects to /volunteer/dashboard.
+- Verify access to login, sign up, and dashboard routes is functional.

@@ -17,7 +17,7 @@
 
             <nav>
                 @auth
-                    <a href="{{ route('dashboard') }}" class="text-white px-3 py-2 hover:underline">Dashboard</a>
+                    <a href="{{ route('volunteer.dashboard') }}" class="text-white px-3 py-2 hover:underline">Dashboard</a>
                     <form method="POST" action="{{ route('logout') }}" class="inline">
                         @csrf
                         <button type="submit" class="text-white px-3 py-2 hover:underline">Logout</button>
